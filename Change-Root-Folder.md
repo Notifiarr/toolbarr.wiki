@@ -1,6 +1,6 @@
 So you want to move your starr library to a new machine but not sure how to make it find your content? Toolbarr can help!
 
-The DB Migration tool allows you to edit the starr.db database file to update item paths to a new root folder. This allows you to convert from Windows to Linux or vice versa. This page provides a short tutorial on how I migrated by Radarr Library from Linux to Windows. The process is the same for any starr app.
+The DB Migration tool allows you to edit the starr.db database file to update item paths to a new root folder. This allows you to convert from Windows to Linux or vice versa. This page provides a short tutorial on how I migrated my Radarr Library from Linux to Windows. The process is the same for any starr app, and for macOS.
 
 - First, go into Radarr and make a database backup. System -> Backup -> Backup Now
 
