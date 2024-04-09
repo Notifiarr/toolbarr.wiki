@@ -7,6 +7,7 @@ The DB Migration tool allows you to edit the starr.db database file to update it
 ![Screen Shot 2023-03-30 at 4 47 39 PM](https://user-images.githubusercontent.com/2402929/228988977-3f27897d-3813-4977-a713-02bbeccda8bb.png)
 
 - Copy that backup file to your computer. Unzip it.
+  - **Ensure this is local and not over a network drive**
 - Open Toolbarr. Navigate to Radarr.
 
 ![Screen Shot 2023-03-30 at 4 51 23 PM](https://user-images.githubusercontent.com/2402929/228989345-29e48cf7-802e-4ea1-905c-bf4188cf9c7f.png)
